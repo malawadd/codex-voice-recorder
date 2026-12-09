@@ -1,0 +1,8 @@
+node_modules/
+.svelte-kit/
+.playwright-cli/
+build/
+.env
+companion.json
+*.wav
+*.wav.json

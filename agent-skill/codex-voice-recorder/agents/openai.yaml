@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Voice Recorder"
+  short_description: "Record local WAVs with signed-in Codex"
+  default_prompt: "Use $codex-voice-recorder to record my script as a local WAV."
